@@ -1,0 +1,610 @@
+kepid,quality_flag,meaning,occurrences
+10252275,8192,['Cosmic ray in collateral data'],2197
+10252275,16,['Zero crossing'],1488
+10252275,128,['Cosmic ray in optimal aperture'],1360
+10252275,32768,['No fine point'],96
+10252275,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",75
+10252275,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",66
+10252275,32784,"['Zero crossing', 'No fine point']",48
+10252275,8208,"['Zero crossing', 'Cosmic ray in collateral data']",47
+10252275,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",33
+10252275,262144,['Rolling band in full mask'],27
+10252275,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",22
+10252275,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",19
+10252275,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",18
+10252275,64,['Argabrightening'],15
+10252275,4096,['Argabrightening on CCD'],10
+10252275,4160,"['Argabrightening', 'Argabrightening on CCD']",8
+10252275,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",6
+10252275,10368,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Cosmic ray in collateral data']",5
+10252275,8336,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",3
+10252275,2192,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Impulsive outlier']",3
+10252275,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+10252275,4176,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD']",1
+10252275,80,"['Zero crossing', 'Argabrightening']",1
+10252275,270336,"['Cosmic ray in collateral data', 'Rolling band in full mask']",1
+10252275,262160,"['Zero crossing', 'Rolling band in full mask']",1
+10252275,8256,"['Argabrightening', 'Cosmic ray in collateral data']",1
+10252275,262288,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Rolling band in full mask']",1
+10281311,16,['Zero crossing'],1548
+10281311,8192,['Cosmic ray in collateral data'],1455
+10281311,128,['Cosmic ray in optimal aperture'],574
+10281311,32768,['No fine point'],96
+10281311,262144,['Rolling band in full mask'],95
+10281311,32784,"['Zero crossing', 'No fine point']",48
+10281311,8208,"['Zero crossing', 'Cosmic ray in collateral data']",31
+10281311,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",28
+10281311,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",28
+10281311,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",23
+10281311,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",20
+10281311,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",16
+10281311,4160,"['Argabrightening', 'Argabrightening on CCD']",15
+10281311,64,['Argabrightening'],14
+10281311,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",12
+10281311,4096,['Argabrightening on CCD'],8
+10281311,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",6
+10281311,1024,['Sudden sensitivity dropout'],2
+10281311,10368,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Cosmic ray in collateral data']",2
+10281311,2064,"['Zero crossing', 'Impulsive outlier']",2
+10281311,4176,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD']",1
+10281311,80,"['Zero crossing', 'Argabrightening']",1
+10281311,270336,"['Cosmic ray in collateral data', 'Rolling band in full mask']",1
+10281311,8384,"['Argabrightening', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",1
+11192998,8192,['Cosmic ray in collateral data'],1578
+11192998,16,['Zero crossing'],1521
+11192998,128,['Cosmic ray in optimal aperture'],718
+11192998,262144,['Rolling band in full mask'],193
+11192998,32768,['No fine point'],96
+11192998,32784,"['Zero crossing', 'No fine point']",48
+11192998,8208,"['Zero crossing', 'Cosmic ray in collateral data']",40
+11192998,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",39
+11192998,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",31
+11192998,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",23
+11192998,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",19
+11192998,64,['Argabrightening'],17
+11192998,4160,"['Argabrightening', 'Argabrightening on CCD']",15
+11192998,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",11
+11192998,4096,['Argabrightening on CCD'],8
+11192998,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",8
+11192998,262160,"['Zero crossing', 'Rolling band in full mask']",6
+11192998,270336,"['Cosmic ray in collateral data', 'Rolling band in full mask']",4
+11192998,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",3
+11192998,2192,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Impulsive outlier']",2
+11192998,262272,"['Cosmic ray in optimal aperture', 'Rolling band in full mask']",2
+11192998,10240,"['Impulsive outlier', 'Cosmic ray in collateral data']",1
+11192998,274496,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data', 'Rolling band in full mask']",1
+11192998,266304,"['Argabrightening', 'Argabrightening on CCD', 'Rolling band in full mask']",1
+11192998,2048,['Impulsive outlier'],1
+11192998,4176,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD']",1
+11192998,270352,"['Zero crossing', 'Cosmic ray in collateral data', 'Rolling band in full mask']",1
+11192998,80,"['Zero crossing', 'Argabrightening']",1
+11962284,8192,['Cosmic ray in collateral data'],1999
+11962284,16,['Zero crossing'],1512
+11962284,128,['Cosmic ray in optimal aperture'],1511
+11962284,32768,['No fine point'],96
+11962284,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",68
+11962284,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",53
+11962284,8208,"['Zero crossing', 'Cosmic ray in collateral data']",52
+11962284,32784,"['Zero crossing', 'No fine point']",48
+11962284,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",44
+11962284,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",24
+11962284,64,['Argabrightening'],17
+11962284,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",16
+11962284,4160,"['Argabrightening', 'Argabrightening on CCD']",11
+11962284,4096,['Argabrightening on CCD'],4
+11962284,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",2
+11962284,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",1
+11962284,393232,"['Zero crossing', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+11962284,12368,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",1
+11962284,262144,['Rolling band in full mask'],1
+11962284,8256,"['Argabrightening', 'Cosmic ray in collateral data']",1
+11962284,8272,"['Zero crossing', 'Argabrightening', 'Cosmic ray in collateral data']",1
+11962284,8384,"['Argabrightening', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",1
+11962284,1024,['Sudden sensitivity dropout'],1
+12058204,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",4041
+12058204,8192,['Cosmic ray in collateral data'],1716
+12058204,16,['Zero crossing'],1428
+12058204,128,['Cosmic ray in optimal aperture'],988
+12058204,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",110
+12058204,393232,"['Zero crossing', 'Rolling band in optimal aperture', 'Rolling band in full mask']",100
+12058204,32768,['No fine point'],96
+12058204,393344,"['Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",91
+12058204,262144,['Rolling band in full mask'],61
+12058204,32784,"['Zero crossing', 'No fine point']",48
+12058204,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",38
+12058204,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",36
+12058204,8208,"['Zero crossing', 'Cosmic ray in collateral data']",35
+12058204,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",20
+12058204,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",19
+12058204,64,['Argabrightening'],14
+12058204,4160,"['Argabrightening', 'Argabrightening on CCD']",13
+12058204,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",12
+12058204,4096,['Argabrightening on CCD'],6
+12058204,393360,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",5
+12058204,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",5
+12058204,401536,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",5
+12058204,10368,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Cosmic ray in collateral data']",2
+12058204,270336,"['Cosmic ray in collateral data', 'Rolling band in full mask']",2
+12058204,8336,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",2
+12058204,401424,"['Zero crossing', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",2
+12058204,395392,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+12058204,262160,"['Zero crossing', 'Rolling band in full mask']",1
+12058204,4176,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD']",1
+12058204,405568,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+12058204,397376,"['Argabrightening', 'Argabrightening on CCD', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+12058204,405504,"['Argabrightening on CCD', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+12058204,80,"['Zero crossing', 'Argabrightening']",1
+12058204,2048,['Impulsive outlier'],1
+12058204,401472,"['Argabrightening', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+12058204,8256,"['Argabrightening', 'Cosmic ray in collateral data']",1
+12406749,8192,['Cosmic ray in collateral data'],1636
+12406749,16,['Zero crossing'],1428
+12406749,128,['Cosmic ray in optimal aperture'],920
+12406749,262144,['Rolling band in full mask'],115
+12406749,32768,['No fine point'],96
+12406749,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",92
+12406749,32784,"['Zero crossing', 'No fine point']",48
+12406749,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",46
+12406749,8208,"['Zero crossing', 'Cosmic ray in collateral data']",40
+12406749,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",36
+12406749,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",26
+12406749,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",23
+12406749,64,['Argabrightening'],14
+12406749,4160,"['Argabrightening', 'Argabrightening on CCD']",14
+12406749,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",11
+12406749,4096,['Argabrightening on CCD'],5
+12406749,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",5
+12406749,393232,"['Zero crossing', 'Rolling band in optimal aperture', 'Rolling band in full mask']",3
+12406749,270336,"['Cosmic ray in collateral data', 'Rolling band in full mask']",3
+12406749,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",2
+12406749,8336,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",1
+12406749,4176,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD']",1
+12406749,262272,"['Cosmic ray in optimal aperture', 'Rolling band in full mask']",1
+12406749,262160,"['Zero crossing', 'Rolling band in full mask']",1
+12406749,2048,['Impulsive outlier'],1
+12406749,80,"['Zero crossing', 'Argabrightening']",1
+12406749,8384,"['Argabrightening', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",1
+12406749,8256,"['Argabrightening', 'Cosmic ray in collateral data']",1
+3542928,8192,['Cosmic ray in collateral data'],1988
+3542928,16,['Zero crossing'],1489
+3542928,128,['Cosmic ray in optimal aperture'],1374
+3542928,32768,['No fine point'],96
+3542928,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",62
+3542928,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",62
+3542928,8208,"['Zero crossing', 'Cosmic ray in collateral data']",53
+3542928,32784,"['Zero crossing', 'No fine point']",48
+3542928,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",38
+3542928,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",24
+3542928,262144,['Rolling band in full mask'],23
+3542928,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",16
+3542928,64,['Argabrightening'],16
+3542928,4160,"['Argabrightening', 'Argabrightening on CCD']",10
+3542928,4096,['Argabrightening on CCD'],6
+3542928,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",4
+3542928,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",3
+3542928,262160,"['Zero crossing', 'Rolling band in full mask']",3
+3542928,2048,['Impulsive outlier'],3
+3542928,8336,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",2
+3542928,8384,"['Argabrightening', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",1
+3542928,4176,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD']",1
+3542928,80,"['Zero crossing', 'Argabrightening']",1
+3542928,8256,"['Argabrightening', 'Cosmic ray in collateral data']",1
+4243911,8192,['Cosmic ray in collateral data'],1855
+4243911,16,['Zero crossing'],1505
+4243911,128,['Cosmic ray in optimal aperture'],1358
+4243911,425984,"['No fine point', 'Rolling band in optimal aperture', 'Rolling band in full mask']",72
+4243911,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",68
+4243911,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",62
+4243911,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",61
+4243911,32784,"['Zero crossing', 'No fine point']",48
+4243911,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",41
+4243911,8208,"['Zero crossing', 'Cosmic ray in collateral data']",35
+4243911,32768,['No fine point'],24
+4243911,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",24
+4243911,64,['Argabrightening'],18
+4243911,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",14
+4243911,4160,"['Argabrightening', 'Argabrightening on CCD']",11
+4243911,4096,['Argabrightening on CCD'],7
+4243911,262144,['Rolling band in full mask'],4
+4243911,393344,"['Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",4
+4243911,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",3
+4243911,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",3
+4243911,2048,['Impulsive outlier'],1
+4243911,80,"['Zero crossing', 'Argabrightening']",1
+4243911,1024,['Sudden sensitivity dropout'],1
+4243911,4176,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD']",1
+4243911,8384,"['Argabrightening', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",1
+4243911,262272,"['Cosmic ray in optimal aperture', 'Rolling band in full mask']",1
+4243911,8336,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",1
+4243911,8256,"['Argabrightening', 'Cosmic ray in collateral data']",1
+4739565,8192,['Cosmic ray in collateral data'],1912
+4739565,16,['Zero crossing'],1486
+4739565,128,['Cosmic ray in optimal aperture'],1218
+4739565,32768,['No fine point'],96
+4739565,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",61
+4739565,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",55
+4739565,8208,"['Zero crossing', 'Cosmic ray in collateral data']",54
+4739565,32784,"['Zero crossing', 'No fine point']",48
+4739565,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",24
+4739565,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",23
+4739565,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",17
+4739565,64,['Argabrightening'],16
+4739565,4160,"['Argabrightening', 'Argabrightening on CCD']",12
+4739565,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",8
+4739565,262144,['Rolling band in full mask'],7
+4739565,4096,['Argabrightening on CCD'],6
+4739565,8336,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",6
+4739565,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",3
+4739565,1024,['Sudden sensitivity dropout'],2
+4739565,10368,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Cosmic ray in collateral data']",1
+4739565,4176,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD']",1
+4739565,2192,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Impulsive outlier']",1
+4739565,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+4739565,2064,"['Zero crossing', 'Impulsive outlier']",1
+4739565,80,"['Zero crossing', 'Argabrightening']",1
+4815520,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",3262
+4815520,8192,['Cosmic ray in collateral data'],2415
+4815520,128,['Cosmic ray in optimal aperture'],1796
+4815520,16,['Zero crossing'],931
+4815520,262144,['Rolling band in full mask'],237
+4815520,393232,"['Zero crossing', 'Rolling band in optimal aperture', 'Rolling band in full mask']",177
+4815520,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",173
+4815520,393344,"['Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",163
+4815520,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",127
+4815520,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",116
+4815520,32768,['No fine point'],94
+4815520,32784,"['Zero crossing', 'No fine point']",47
+4815520,8208,"['Zero crossing', 'Cosmic ray in collateral data']",41
+4815520,262160,"['Zero crossing', 'Rolling band in full mask']",40
+4815520,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",20
+4815520,64,['Argabrightening'],17
+4815520,393360,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",14
+4815520,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",14
+4815520,270336,"['Cosmic ray in collateral data', 'Rolling band in full mask']",13
+4815520,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",11
+4815520,2192,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Impulsive outlier']",11
+4815520,401424,"['Zero crossing', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",9
+4815520,401536,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",8
+4815520,8336,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",7
+4815520,4160,"['Argabrightening', 'Argabrightening on CCD']",5
+4815520,262272,"['Cosmic ray in optimal aperture', 'Rolling band in full mask']",5
+4815520,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",4
+4815520,395408,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Impulsive outlier', 'Rolling band in optimal aperture', 'Rolling band in full mask']",4
+4815520,4096,['Argabrightening on CCD'],4
+4815520,395392,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Rolling band in optimal aperture', 'Rolling band in full mask']",3
+4815520,262288,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Rolling band in full mask']",2
+4815520,425984,"['No fine point', 'Rolling band in optimal aperture', 'Rolling band in full mask']",2
+4815520,2064,"['Zero crossing', 'Impulsive outlier']",2
+4815520,405504,"['Argabrightening on CCD', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",2
+4815520,10384,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Impulsive outlier', 'Cosmic ray in collateral data']",1
+4815520,394368,"['Cosmic ray in optimal aperture', 'Sudden sensitivity dropout', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+4815520,8400,"['Zero crossing', 'Argabrightening', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",1
+4815520,8272,"['Zero crossing', 'Argabrightening', 'Cosmic ray in collateral data']",1
+4815520,270352,"['Zero crossing', 'Cosmic ray in collateral data', 'Rolling band in full mask']",1
+4815520,266240,"['Argabrightening on CCD', 'Rolling band in full mask']",1
+4815520,397312,"['Argabrightening on CCD', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+4815520,270464,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data', 'Rolling band in full mask']",1
+4815520,426000,"['Zero crossing', 'No fine point', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+5026023,8192,['Cosmic ray in collateral data'],1460
+5026023,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",1381
+5026023,16,['Zero crossing'],1257
+5026023,128,['Cosmic ray in optimal aperture'],682
+5026023,32768,['No fine point'],74
+5026023,393232,"['Zero crossing', 'Rolling band in optimal aperture', 'Rolling band in full mask']",63
+5026023,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",44
+5026023,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",40
+5026023,8208,"['Zero crossing', 'Cosmic ray in collateral data']",34
+5026023,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",29
+5026023,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",28
+5026023,393344,"['Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",27
+5026023,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",18
+5026023,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",14
+5026023,64,['Argabrightening'],13
+5026023,262144,['Rolling band in full mask'],11
+5026023,4160,"['Argabrightening', 'Argabrightening on CCD']",5
+5026023,4096,['Argabrightening on CCD'],5
+5026023,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",4
+5026023,8336,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",2
+5026023,425984,"['No fine point', 'Rolling band in optimal aperture', 'Rolling band in full mask']",2
+5026023,8256,"['Argabrightening', 'Cosmic ray in collateral data']",2
+5026023,393360,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",2
+5026023,2048,['Impulsive outlier'],2
+5026023,262272,"['Cosmic ray in optimal aperture', 'Rolling band in full mask']",2
+5026023,2192,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Impulsive outlier']",1
+5026023,12368,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",1
+5026023,2064,"['Zero crossing', 'Impulsive outlier']",1
+5026023,397376,"['Argabrightening', 'Argabrightening on CCD', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+5026023,10368,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Cosmic ray in collateral data']",1
+5026023,1152,"['Cosmic ray in optimal aperture', 'Sudden sensitivity dropout']",1
+5026023,401424,"['Zero crossing', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+5213404,8192,['Cosmic ray in collateral data'],1902
+5213404,16,['Zero crossing'],1430
+5213404,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",1310
+5213404,128,['Cosmic ray in optimal aperture'],982
+5213404,262144,['Rolling band in full mask'],897
+5213404,32768,['No fine point'],92
+5213404,393232,"['Zero crossing', 'Rolling band in optimal aperture', 'Rolling band in full mask']",61
+5213404,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",51
+5213404,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",50
+5213404,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",50
+5213404,32784,"['Zero crossing', 'No fine point']",48
+5213404,8208,"['Zero crossing', 'Cosmic ray in collateral data']",41
+5213404,393344,"['Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",36
+5213404,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",35
+5213404,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",19
+5213404,262160,"['Zero crossing', 'Rolling band in full mask']",17
+5213404,64,['Argabrightening'],16
+5213404,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",13
+5213404,262272,"['Cosmic ray in optimal aperture', 'Rolling band in full mask']",12
+5213404,4160,"['Argabrightening', 'Argabrightening on CCD']",12
+5213404,270336,"['Cosmic ray in collateral data', 'Rolling band in full mask']",11
+5213404,4096,['Argabrightening on CCD'],6
+5213404,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",5
+5213404,294912,"['No fine point', 'Rolling band in full mask']",4
+5213404,8336,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",3
+5213404,401424,"['Zero crossing', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",3
+5213404,264320,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Rolling band in full mask']",2
+5213404,10368,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Cosmic ray in collateral data']",2
+5213404,393360,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",2
+5213404,272512,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Cosmic ray in collateral data', 'Rolling band in full mask']",1
+5213404,2048,['Impulsive outlier'],1
+5213404,4176,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD']",1
+5213404,397312,"['Argabrightening on CCD', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+5213404,405504,"['Argabrightening on CCD', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+5213404,8256,"['Argabrightening', 'Cosmic ray in collateral data']",1
+5213404,395392,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+5213404,8384,"['Argabrightening', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",1
+5213404,2192,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Impulsive outlier']",1
+5213404,80,"['Zero crossing', 'Argabrightening']",1
+5213404,270464,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data', 'Rolling band in full mask']",1
+5706966,8192,['Cosmic ray in collateral data'],1614
+5706966,16,['Zero crossing'],1490
+5706966,262144,['Rolling band in full mask'],905
+5706966,128,['Cosmic ray in optimal aperture'],825
+5706966,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",764
+5706966,32768,['No fine point'],96
+5706966,32784,"['Zero crossing', 'No fine point']",48
+5706966,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",40
+5706966,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",40
+5706966,262160,"['Zero crossing', 'Rolling band in full mask']",36
+5706966,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",31
+5706966,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",26
+5706966,8208,"['Zero crossing', 'Cosmic ray in collateral data']",25
+5706966,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",17
+5706966,64,['Argabrightening'],16
+5706966,270336,"['Cosmic ray in collateral data', 'Rolling band in full mask']",15
+5706966,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",15
+5706966,393232,"['Zero crossing', 'Rolling band in optimal aperture', 'Rolling band in full mask']",14
+5706966,262272,"['Cosmic ray in optimal aperture', 'Rolling band in full mask']",10
+5706966,4160,"['Argabrightening', 'Argabrightening on CCD']",9
+5706966,4096,['Argabrightening on CCD'],8
+5706966,393344,"['Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",7
+5706966,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",3
+5706966,8256,"['Argabrightening', 'Cosmic ray in collateral data']",2
+5706966,270352,"['Zero crossing', 'Cosmic ray in collateral data', 'Rolling band in full mask']",2
+5706966,393280,"['Argabrightening', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+5706966,274496,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data', 'Rolling band in full mask']",1
+5706966,266304,"['Argabrightening', 'Argabrightening on CCD', 'Rolling band in full mask']",1
+5706966,12368,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",1
+5706966,405504,"['Argabrightening on CCD', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+5706966,80,"['Zero crossing', 'Argabrightening']",1
+5706966,262288,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Rolling band in full mask']",1
+5706966,2064,"['Zero crossing', 'Impulsive outlier']",1
+5706966,10368,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Cosmic ray in collateral data']",1
+5872139,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",6069
+5872139,262144,['Rolling band in full mask'],2499
+5872139,16,['Zero crossing'],1028
+5872139,8192,['Cosmic ray in collateral data'],1000
+5872139,128,['Cosmic ray in optimal aperture'],456
+5872139,393232,"['Zero crossing', 'Rolling band in optimal aperture', 'Rolling band in full mask']",188
+5872139,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",127
+5872139,262160,"['Zero crossing', 'Rolling band in full mask']",72
+5872139,270336,"['Cosmic ray in collateral data', 'Rolling band in full mask']",52
+5872139,32784,"['Zero crossing', 'No fine point']",48
+5872139,32768,['No fine point'],47
+5872139,393344,"['Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",39
+5872139,425984,"['No fine point', 'Rolling band in optimal aperture', 'Rolling band in full mask']",26
+5872139,294912,"['No fine point', 'Rolling band in full mask']",23
+5872139,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",22
+5872139,8208,"['Zero crossing', 'Cosmic ray in collateral data']",20
+5872139,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",16
+5872139,262272,"['Cosmic ray in optimal aperture', 'Rolling band in full mask']",16
+5872139,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",13
+5872139,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",12
+5872139,4096,['Argabrightening on CCD'],11
+5872139,64,['Argabrightening'],8
+5872139,4160,"['Argabrightening', 'Argabrightening on CCD']",7
+5872139,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",6
+5872139,393360,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",4
+5872139,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",4
+5872139,393280,"['Argabrightening', 'Rolling band in optimal aperture', 'Rolling band in full mask']",4
+5872139,401424,"['Zero crossing', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",3
+5872139,262208,"['Argabrightening', 'Rolling band in full mask']",2
+5872139,405504,"['Argabrightening on CCD', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",2
+5872139,274496,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data', 'Rolling band in full mask']",2
+5872139,395392,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+5872139,395408,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Impulsive outlier', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+5872139,266304,"['Argabrightening', 'Argabrightening on CCD', 'Rolling band in full mask']",1
+5872139,8256,"['Argabrightening', 'Cosmic ray in collateral data']",1
+5872139,4176,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD']",1
+5872139,274432,"['Argabrightening on CCD', 'Cosmic ray in collateral data', 'Rolling band in full mask']",1
+5872139,80,"['Zero crossing', 'Argabrightening']",1
+5872139,270352,"['Zero crossing', 'Cosmic ray in collateral data', 'Rolling band in full mask']",1
+5872139,405568,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+5872139,2048,['Impulsive outlier'],1
+5872139,1024,['Sudden sensitivity dropout'],1
+6462874,262144,['Rolling band in full mask'],1967
+6462874,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",717
+6462874,8192,['Cosmic ray in collateral data'],682
+6462874,16,['Zero crossing'],576
+6462874,128,['Cosmic ray in optimal aperture'],268
+6462874,270336,"['Cosmic ray in collateral data', 'Rolling band in full mask']",50
+6462874,262160,"['Zero crossing', 'Rolling band in full mask']",36
+6462874,262272,"['Cosmic ray in optimal aperture', 'Rolling band in full mask']",29
+6462874,393232,"['Zero crossing', 'Rolling band in optimal aperture', 'Rolling band in full mask']",25
+6462874,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",17
+6462874,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",15
+6462874,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",14
+6462874,8208,"['Zero crossing', 'Cosmic ray in collateral data']",12
+6462874,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",11
+6462874,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",10
+6462874,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",9
+6462874,393344,"['Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",9
+6462874,64,['Argabrightening'],7
+6462874,4160,"['Argabrightening', 'Argabrightening on CCD']",5
+6462874,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",4
+6462874,262208,"['Argabrightening', 'Rolling band in full mask']",1
+6462874,4176,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD']",1
+6462874,264336,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Impulsive outlier', 'Rolling band in full mask']",1
+6462874,274432,"['Argabrightening on CCD', 'Cosmic ray in collateral data', 'Rolling band in full mask']",1
+6462874,8256,"['Argabrightening', 'Cosmic ray in collateral data']",1
+6462874,401536,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+6462874,4096,['Argabrightening on CCD'],1
+6462874,32768,['No fine point'],1
+6774880,8192,['Cosmic ray in collateral data'],1820
+6774880,16,['Zero crossing'],1526
+6774880,128,['Cosmic ray in optimal aperture'],992
+6774880,32768,['No fine point'],96
+6774880,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",50
+6774880,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",48
+6774880,32784,"['Zero crossing', 'No fine point']",48
+6774880,8208,"['Zero crossing', 'Cosmic ray in collateral data']",44
+6774880,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",39
+6774880,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",22
+6774880,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",17
+6774880,4160,"['Argabrightening', 'Argabrightening on CCD']",12
+6774880,64,['Argabrightening'],9
+6774880,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",8
+6774880,4096,['Argabrightening on CCD'],8
+6774880,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",3
+6774880,10368,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Cosmic ray in collateral data']",2
+6774880,8384,"['Argabrightening', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",1
+6774880,4176,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD']",1
+6774880,8256,"['Argabrightening', 'Cosmic ray in collateral data']",1
+6774880,2048,['Impulsive outlier'],1
+6774880,80,"['Zero crossing', 'Argabrightening']",1
+6891543,262144,['Rolling band in full mask'],1804
+6891543,8192,['Cosmic ray in collateral data'],1687
+6891543,16,['Zero crossing'],1437
+6891543,128,['Cosmic ray in optimal aperture'],779
+6891543,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",659
+6891543,32768,['No fine point'],96
+6891543,262160,"['Zero crossing', 'Rolling band in full mask']",87
+6891543,270336,"['Cosmic ray in collateral data', 'Rolling band in full mask']",56
+6891543,32784,"['Zero crossing', 'No fine point']",48
+6891543,8208,"['Zero crossing', 'Cosmic ray in collateral data']",42
+6891543,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",26
+6891543,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",24
+6891543,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",21
+6891543,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",20
+6891543,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",18
+6891543,393232,"['Zero crossing', 'Rolling band in optimal aperture', 'Rolling band in full mask']",16
+6891543,4160,"['Argabrightening', 'Argabrightening on CCD']",15
+6891543,64,['Argabrightening'],15
+6891543,262272,"['Cosmic ray in optimal aperture', 'Rolling band in full mask']",13
+6891543,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",9
+6891543,393344,"['Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",8
+6891543,4096,['Argabrightening on CCD'],7
+6891543,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",5
+6891543,264320,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Rolling band in full mask']",3
+6891543,8384,"['Argabrightening', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",2
+6891543,2192,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Impulsive outlier']",2
+6891543,10368,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Cosmic ray in collateral data']",1
+6891543,8256,"['Argabrightening', 'Cosmic ray in collateral data']",1
+6891543,395392,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+6891543,4176,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD']",1
+6891543,8400,"['Zero crossing', 'Argabrightening', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",1
+6891543,262208,"['Argabrightening', 'Rolling band in full mask']",1
+6891543,270352,"['Zero crossing', 'Cosmic ray in collateral data', 'Rolling band in full mask']",1
+6891543,401536,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+9003126,8192,['Cosmic ray in collateral data'],1758
+9003126,16,['Zero crossing'],1535
+9003126,128,['Cosmic ray in optimal aperture'],761
+9003126,32768,['No fine point'],96
+9003126,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",57
+9003126,32784,"['Zero crossing', 'No fine point']",48
+9003126,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",43
+9003126,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",42
+9003126,8208,"['Zero crossing', 'Cosmic ray in collateral data']",38
+9003126,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",28
+9003126,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",26
+9003126,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",19
+9003126,64,['Argabrightening'],13
+9003126,4160,"['Argabrightening', 'Argabrightening on CCD']",13
+9003126,262144,['Rolling band in full mask'],6
+9003126,4096,['Argabrightening on CCD'],6
+9003126,2064,"['Zero crossing', 'Impulsive outlier']",4
+9003126,8336,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",2
+9003126,10368,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Cosmic ray in collateral data']",2
+9003126,3216,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Sudden sensitivity dropout', 'Impulsive outlier']",1
+9003126,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",1
+9003126,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+9003126,12368,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",1
+9003126,8256,"['Argabrightening', 'Cosmic ray in collateral data']",1
+9003126,262160,"['Zero crossing', 'Rolling band in full mask']",1
+9003126,80,"['Zero crossing', 'Argabrightening']",1
+9003126,10240,"['Impulsive outlier', 'Cosmic ray in collateral data']",1
+9003126,8384,"['Argabrightening', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",1
+9328864,8192,['Cosmic ray in collateral data'],2083
+9328864,16,['Zero crossing'],1497
+9328864,128,['Cosmic ray in optimal aperture'],1020
+9328864,32768,['No fine point'],96
+9328864,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",59
+9328864,32784,"['Zero crossing', 'No fine point']",48
+9328864,8208,"['Zero crossing', 'Cosmic ray in collateral data']",48
+9328864,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",43
+9328864,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",25
+9328864,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",23
+9328864,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",21
+9328864,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",20
+9328864,4160,"['Argabrightening', 'Argabrightening on CCD']",13
+9328864,64,['Argabrightening'],11
+9328864,4096,['Argabrightening on CCD'],7
+9328864,10368,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Cosmic ray in collateral data']",3
+9328864,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",3
+9328864,2192,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Impulsive outlier']",2
+9328864,8336,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",2
+9328864,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+9328864,12368,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",1
+9328864,8256,"['Argabrightening', 'Cosmic ray in collateral data']",1
+9328864,208,"['Zero crossing', 'Argabrightening', 'Cosmic ray in optimal aperture']",1
+9328864,393232,"['Zero crossing', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+9328864,393344,"['Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+9396760,393216,"['Rolling band in optimal aperture', 'Rolling band in full mask']",2458
+9396760,8192,['Cosmic ray in collateral data'],1606
+9396760,262144,['Rolling band in full mask'],1581
+9396760,16,['Zero crossing'],1454
+9396760,128,['Cosmic ray in optimal aperture'],857
+9396760,32768,['No fine point'],88
+9396760,401408,"['Cosmic ray in collateral data', 'Rolling band in optimal aperture', 'Rolling band in full mask']",58
+9396760,393344,"['Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",53
+9396760,8320,"['Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",42
+9396760,144,"['Zero crossing', 'Cosmic ray in optimal aperture']",41
+9396760,262160,"['Zero crossing', 'Rolling band in full mask']",41
+9396760,270336,"['Cosmic ray in collateral data', 'Rolling band in full mask']",40
+9396760,8208,"['Zero crossing', 'Cosmic ray in collateral data']",39
+9396760,2176,"['Cosmic ray in optimal aperture', 'Impulsive outlier']",38
+9396760,393232,"['Zero crossing', 'Rolling band in optimal aperture', 'Rolling band in full mask']",28
+9396760,32784,"['Zero crossing', 'No fine point']",27
+9396760,12288,"['Argabrightening on CCD', 'Cosmic ray in collateral data']",25
+9396760,4160,"['Argabrightening', 'Argabrightening on CCD']",17
+9396760,262272,"['Cosmic ray in optimal aperture', 'Rolling band in full mask']",17
+9396760,426000,"['Zero crossing', 'No fine point', 'Rolling band in optimal aperture', 'Rolling band in full mask']",17
+9396760,12352,"['Argabrightening', 'Argabrightening on CCD', 'Cosmic ray in collateral data']",13
+9396760,64,['Argabrightening'],12
+9396760,425984,"['No fine point', 'Rolling band in optimal aperture', 'Rolling band in full mask']",8
+9396760,4096,['Argabrightening on CCD'],7
+9396760,294928,"['Zero crossing', 'No fine point', 'Rolling band in full mask']",4
+9396760,393360,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",3
+9396760,10368,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Cosmic ray in collateral data']",2
+9396760,192,"['Argabrightening', 'Cosmic ray in optimal aperture']",2
+9396760,393280,"['Argabrightening', 'Rolling band in optimal aperture', 'Rolling band in full mask']",2
+9396760,397376,"['Argabrightening', 'Argabrightening on CCD', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+9396760,393408,"['Argabrightening', 'Cosmic ray in optimal aperture', 'Rolling band in optimal aperture', 'Rolling band in full mask']",1
+9396760,2192,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Impulsive outlier']",1
+9396760,80,"['Zero crossing', 'Argabrightening']",1
+9396760,4176,"['Zero crossing', 'Argabrightening', 'Argabrightening on CCD']",1
+9396760,8336,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Cosmic ray in collateral data']",1
+9396760,262288,"['Zero crossing', 'Cosmic ray in optimal aperture', 'Rolling band in full mask']",1
+9396760,2048,['Impulsive outlier'],1
+9396760,264320,"['Cosmic ray in optimal aperture', 'Impulsive outlier', 'Rolling band in full mask']",1

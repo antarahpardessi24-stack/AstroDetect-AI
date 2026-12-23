@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AstroDetect AI | Exoplanet Signal Analysis</title>
+    <link rel="stylesheet" href="/app/style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="brand">
+            <span class="brand-icon">✦</span>
+            <div>
+                <h2>AstroDetect <span>AI</span></h2>
+                <small>ASTRONOMICAL SIGNAL INTELLIGENCE</small>
+            </div>
+        </div>
+        <span class="system-status">● API READY</span>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <p class="eyebrow">EXOPLANET DISCOVERY PLATFORM</p>
+            <h1>Explore the signals<br>hidden in the stars.</h1>
+            <p class="subtitle">
+                Upload a Kepler light curve and analyse stellar brightness
+                measurements using AstroDetect AI.
+            </p>
+        </section>
+
+        <section class="upload-card">
+            <h2>Upload Light Curve</h2>
+            <p>Choose a Kepler CSV file containing time and flux measurements.</p>
+
+            <div class="upload-area">
+                <div class="upload-icon">↑</div>
+                <label for="fileInput" class="upload-label">
+                    Choose CSV File
+                </label>
+                <input type="file" id="fileInput" accept=".csv">
+                <p id="fileName">No file selected</p>
+            </div>
+
+            <button id="uploadButton">Analyse Light Curve</button>
+            <p id="message" class="message"></p>
+        </section>
+
+        <section id="results" class="results hidden">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">ANALYSIS REPORT</p>
+                    <h2>Light Curve Overview</h2>
+                </div>
+                <span class="success-tag">UPLOAD SUCCESSFUL</span>
+            </div>
+
+            <p id="resultFilename" class="filename"></p>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <p>Total Observations</p>
+                    <h3 id="totalRows">—</h3>
+                </div>
+
+                <div class="stat-card">
+                    <p>Valid Observations</p>
+                    <h3 id="validRows">—</h3>
+                </div>
+
+                <div class="stat-card">
+                    <p>Removed Rows</p>
+                    <h3 id="removedRows">—</h3>
+                </div>
+
+                <div class="stat-card">
+                    <p>Time Span</p>
+                    <h3 id="timeSpan">—</h3>
+                </div>
+
+                <div class="stat-card">
+                    <p>Mean Flux</p>
+                    <h3 id="meanFlux">—</h3>
+                </div>
+
+                <div class="stat-card">
+                    <p>Flux Variation</p>
+                    <h3 id="stdFlux">—</h3>
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <h2>Stellar Brightness Over Time</h2>
+                <p>Sampled time and normalized flux measurements</p>
+                <canvas id="lightCurveChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h2>Data Quality Summary</h2>
+                <div class="quality-row">
+                    <span>Valid observations</span>
+                    <strong id="validPercentage">—</strong>
+                </div>
+                <div class="progress-track">
+                    <div id="qualityBar" class="progress-bar"></div>
+                </div>
+                <p id="qualityDescription"></p>
+            </div>
+
+            <div class="notice">
+                <strong>Classification not yet performed</strong>
+                <p>
+                    This report contains upload validation and statistical
+                    analysis only. No exoplanet detection or classification
+                    has been made.
+                </p>
+            </div>
+
+        </section>
+
+        <footer>
+            AstroDetect AI · Machine Learning-Based Astronomical Signal Classification
+        </footer>
+
+    </main>
+
+    <script src="/app/app.js"></script>
+</body>
+</html>

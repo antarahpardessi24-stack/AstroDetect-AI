@@ -1,0 +1,643 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080611">
+    <title>AstroDetect AI | Nebula Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CINEMATIC INTRO -->
+    <div id="introScreen" class="intro-screen">
+        <div class="intro-stars"></div>
+
+        <div class="intro-content">
+            <div class="intro-orbit orbit-one"></div>
+            <div class="intro-orbit orbit-two"></div>
+
+            <div class="intro-planet">
+                <div class="intro-scan"></div>
+            </div>
+
+            <div class="intro-brand">✦ ASTRODETECT AI</div>
+            <h1>EXOPLANET SIGNAL DETECTED</h1>
+
+            <p id="introMessage">
+                Initializing deep space observatory...
+            </p>
+
+            <div class="intro-loader"><div></div></div>
+
+            <span class="intro-coordinates">
+                DEEP SPACE EXPLORATION SYSTEM
+            </span>
+        </div>
+
+        <button id="skipIntro" class="skip-intro">
+            SKIP INTRO →
+        </button>
+    </div>
+
+    <!-- COSMIC BACKGROUND -->
+    <canvas id="cosmicCanvas"></canvas>
+
+    <div class="nebula nebula-one"></div>
+    <div class="nebula nebula-two"></div>
+
+    <div class="planet planet-saturn"><span></span></div>
+    <div class="planet planet-violet"></div>
+    <div class="planet planet-blue"></div>
+
+    <!-- APPLICATION -->
+    <div class="app-shell">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar glass">
+
+            <a class="brand" href="/app/" id="brandHome">
+                <span class="brand-mark">✦</span>
+                <span>
+                    <strong>AstroDetect</strong>
+                    <small>AI EXOPLANET EXPLORER</small>
+                </span>
+            </a>
+
+            <div class="side-label">WORKSPACE</div>
+
+            <button class="nav-link active"
+                    type="button"
+                    data-page="overviewPage">
+                <span>⌂</span> Overview
+            </button>
+
+            <button class="nav-link"
+                    type="button"
+                    data-page="analysisPage">
+                <span>◉</span> Light Curve Analysis
+            </button>
+
+            <div class="sidebar-bottom">
+                <div class="status-dot"></div>
+                <div>
+                    <strong>System online</strong>
+                    <small>Local analysis environment</small>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP HEADER -->
+            <header class="topbar">
+                <div>
+                    <div class="eyebrow">
+                        ASTRONOMICAL SIGNAL INTELLIGENCE
+                    </div>
+
+                    <h1>
+                        Explore the <span>unknown.</span>
+                    </h1>
+                </div>
+
+                <div class="top-status">
+                    <i></i> SYSTEM READY
+                </div>
+            </header>
+
+            <!-- PAGE 1: OVERVIEW -->
+            <section id="overviewPage" class="page-section active">
+
+                <section class="hero glass" id="overview">
+
+                    <div class="hero-copy">
+
+                        <div class="eyebrow">
+                            WELCOME TO YOUR OBSERVATORY
+                        </div>
+
+                        <h2>
+                            Discover patterns.<br>
+                            <span>Uncover worlds.</span>
+                        </h2>
+
+                        <p>
+                            Explore astronomical light curves,
+                            identify unusual brightness patterns
+                            and investigate potential exoplanet
+                            transit signals.
+                        </p>
+
+                        <button
+                            class="primary-button"
+                            id="startExploring"
+                            type="button">
+                            Start exploring <span>↗</span>
+                        </button>
+
+                    </div>
+
+                    <div class="hero-orbit">
+
+                        <div class="orbit orbit-a"></div>
+                        <div class="orbit orbit-b"></div>
+
+                        <div class="hero-planet">
+                            <i></i>
+                        </div>
+
+                        <div class="mini-moon"></div>
+
+                    </div>
+
+                    <div class="hero-foot">
+                        <span>✦ DEEP SPACE SIGNAL LAB</span>
+                        <span>NEBULA EXPLORER / 01</span>
+                    </div>
+
+                </section>
+
+                <!-- EXOPLANET TRANSIT ANIMATION -->
+                <section class="transit-section glass">
+
+                    <div class="section-heading">
+                        <div>
+                            <div class="eyebrow">
+                                EXOPLANET SIMULATION
+                            </div>
+
+                            <h2>
+                                The <span>transit phenomenon</span>
+                            </h2>
+                        </div>
+
+                        <span class="section-note">
+                            ILLUSTRATIVE MODEL
+                        </span>
+                    </div>
+
+                    <div class="transit-scene">
+
+                        <div class="transit-stars"></div>
+
+                        <div class="transit-star">
+                            <div class="star-glow"></div>
+                            <div class="star-core"></div>
+                        </div>
+
+                        <div class="transit-planet"></div>
+
+                        <div class="transit-orbit"></div>
+
+                    </div>
+
+                    <div class="transit-description">
+                        <div>
+                            <strong>01 / STELLAR BRIGHTNESS</strong>
+                            <p>
+                                A glowing star emits light that can
+                                be measured by a telescope.
+                            </p>
+                        </div>
+
+                        <div>
+                            <strong>02 / PLANETARY TRANSIT</strong>
+                            <p>
+                                A planet crossing in front of its
+                                host star can cause a small dip in
+                                observed brightness.
+                            </p>
+                        </div>
+                    </div>
+
+                    <p class="simulation-note">
+                        Illustrative animation only — not an actual
+                        exoplanet detection.
+                    </p>
+
+                </section>
+
+                <div class="overview-footer">
+                    <span>ASTRODETECT AI</span>
+                    <span>EXPLORE THE UNIVERSE THROUGH DATA</span>
+                </div>
+
+            </section>
+
+            <!-- PAGE 2: LIGHT CURVE ANALYSIS -->
+            <section id="analysisPage" class="page-section">
+
+                <!-- ANALYSIS HEADING -->
+                <section class="section-heading" id="analysis">
+
+                    <div>
+                        <div class="eyebrow">DATA INGESTION</div>
+
+                        <h2>
+                            Light curve <span>analysis</span>
+                        </h2>
+                    </div>
+
+                    <span class="section-note">
+                        SUPPORTED FORMAT: CSV
+                    </span>
+
+                </section>
+
+                <!-- CSV UPLOAD -->
+                <section class="upload-panel glass">
+
+                    <div class="upload-icon">⇧</div>
+
+                    <h3>Upload your light curve</h3>
+
+                    <p>
+                        Choose a Kepler or TESS light-curve CSV
+                        file to preprocess and inspect.
+                    </p>
+
+                    <label class="file-picker" for="fileInput">
+                        Choose CSV file
+                    </label>
+
+                    <input
+                        id="fileInput"
+                        type="file"
+                        accept=".csv,text/csv"
+                    >
+
+                    <div id="fileName" class="file-name">
+                        No file selected
+                    </div>
+
+                    <button
+                        id="uploadButton"
+                        class="primary-button"
+                        type="button">
+                        Analyze light curve <span>→</span>
+                    </button>
+
+                    <div
+                        id="message"
+                        class="message"
+                        role="status"
+                        aria-live="polite">
+                    </div>
+
+                </section>
+
+                <!-- AI ANALYSIS ANIMATION -->
+                <section
+                    id="analysisLoader"
+                    class="analysis-loader glass hidden"
+                    aria-live="polite">
+
+                    <div class="loader-visual">
+
+                        <div class="loader-orbit loader-orbit-one"></div>
+                        <div class="loader-orbit loader-orbit-two"></div>
+                        <div class="loader-core">✦</div>
+
+                        <div class="loader-particle particle-one"></div>
+                        <div class="loader-particle particle-two"></div>
+                        <div class="loader-particle particle-three"></div>
+
+                    </div>
+
+                    <div class="loader-text">
+                        <div class="eyebrow">
+                            ASTRODETECT AI ENGINE
+                        </div>
+
+                        <h3 id="analysisStage">
+                            Initializing analysis...
+                        </h3>
+
+                        <p>
+                            Processing your astronomical
+                            light-curve dataset.
+                        </p>
+
+                        <div class="analysis-progress">
+                            <div id="analysisProgressBar"></div>
+                        </div>
+
+                        <div class="analysis-steps">
+                            <span>DATA INGESTION</span>
+                            <span>PREPROCESSING</span>
+                            <span>SIGNAL INSPECTION</span>
+                        </div>
+                    </div>
+
+                </section>
+
+                <!-- RESULTS -->
+                <section id="results" class="results hidden">
+
+                    <div class="section-heading result-heading">
+
+                        <div>
+                            <div class="eyebrow">
+                                PREPROCESSING REPORT
+                            </div>
+
+                            <h2>
+                                Analysis <span>overview</span>
+                            </h2>
+                        </div>
+
+                        <span class="file-chip" id="resultFilename">
+                            —
+                        </span>
+
+                    </div>
+
+                    <!-- ANIMATED METRICS -->
+                    <div class="metric-grid">
+
+                        <article class="metric-card glass">
+                            <small>TOTAL OBSERVATIONS</small>
+                            <strong id="overviewTotal">—</strong>
+                            <span>Rows received</span>
+                        </article>
+
+                        <article class="metric-card glass">
+                            <small>VALID OBSERVATIONS</small>
+                            <strong id="overviewValid">—</strong>
+                            <span>Usable data points</span>
+                        </article>
+
+                        <article class="metric-card glass">
+                            <small>DATA QUALITY</small>
+
+                            <strong id="validPercentage">—</strong>
+
+                            <span id="qualityDescription">
+                                Valid data percentage
+                            </span>
+
+                            <div class="quality-track">
+                                <div id="qualityBar"></div>
+                            </div>
+                        </article>
+
+                    </div>
+
+                    <!-- DATASET DETAILS AND CHART -->
+                    <div class="details-grid">
+
+                        <article class="detail-card glass">
+
+                            <div class="card-title">
+                                <div>
+                                    <div class="eyebrow">
+                                        DATASET SUMMARY
+                                    </div>
+
+                                    <h3>Preprocessing details</h3>
+                                </div>
+
+                                <span class="sparkle">✧</span>
+                            </div>
+
+                            <div class="detail-row">
+                                <span>Original rows</span>
+                                <strong id="totalRows">—</strong>
+                            </div>
+
+                            <div class="detail-row">
+                                <span>Valid rows</span>
+                                <strong id="validRows">—</strong>
+                            </div>
+
+                            <div class="detail-row">
+                                <span>Removed rows</span>
+                                <strong id="removedRows">—</strong>
+                            </div>
+
+                            <div class="detail-row">
+                                <span>Time span</span>
+                                <strong id="timeSpan">—</strong>
+                            </div>
+
+                            <div class="detail-row">
+                                <span>Mean flux</span>
+                                <strong id="meanFlux">—</strong>
+                            </div>
+
+                            <div class="detail-row">
+                                <span>Flux standard deviation</span>
+                                <strong id="stdFlux">—</strong>
+                            </div>
+
+                        </article>
+
+                        <!-- LIVE LIGHT CURVE -->
+                        <article class="chart-card glass">
+
+                            <div class="card-title">
+
+                                <div>
+                                    <div class="eyebrow">
+                                        SIGNAL VISUALIZATION
+                                    </div>
+
+                                    <h3>Stellar light curve</h3>
+                                </div>
+
+                                <span class="chart-legend">
+                                    <i></i> Flux
+                                </span>
+
+                            </div>
+
+                            <div class="chart-wrap">
+                                <canvas id="lightCurveChart"></canvas>
+                            </div>
+
+                            <div class="chart-axis">
+                                <span>TIME</span>
+                                <span>RELATIVE FLUX</span>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <!-- BLS EXOPLANET DETECTION RESULTS -->
+                    <section id="blsResults" class="bls-results hidden">
+
+                        <div class="section-heading">
+                            <div>
+                                <div class="eyebrow">BOX LEAST SQUARES ANALYSIS</div>
+                                <h2>Transit <span>detection results</span></h2>
+                            </div>
+
+                            <span class="section-note">EXPLORATORY CANDIDATE</span>
+                        </div>
+
+                        <div class="bls-status glass">
+                            <span class="status-dot"></span>
+                            <div>
+                                <strong id="blsStatusTitle">BLS analysis completed</strong>
+                                <p id="blsInterpretation">
+                                    Evaluating periodic transit-like signals.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="metric-grid bls-metric-grid">
+
+                            <article class="metric-card glass">
+                                <small>BEST ORBITAL PERIOD</small>
+                                <strong id="blsPeriod">—</strong>
+                                <span>Days</span>
+                            </article>
+
+                            <article class="metric-card glass">
+                                <small>TRANSIT DURATION</small>
+                                <strong id="blsDuration">—</strong>
+                                <span>Hours</span>
+                            </article>
+
+                            <article class="metric-card glass">
+                                <small>TRANSIT DEPTH</small>
+                                <strong id="blsDepth">—</strong>
+                                <span>Parts per million (ppm)</span>
+                            </article>
+
+                            <article class="metric-card glass">
+                                <small>BLS POWER</small>
+                                <strong id="blsPower">—</strong>
+                                <span>Periodogram power</span>
+                            </article>
+
+                            <article class="metric-card glass">
+                                <small>DEPTH SNR</small>
+                                <strong id="blsSnr">—</strong>
+                                <span>Signal-to-noise ratio</span>
+                            </article>
+
+                            <article class="metric-card glass">
+                                <small>OBSERVATIONS USED</small>
+                                <strong id="blsObservations">—</strong>
+                                <span>Valid measurements</span>
+                            </article>
+
+                        </div>
+
+                        <!-- EXOPLANET CANDIDATE VALIDATION -->
+                        <article class="detail-card glass candidate-validation">
+
+                            <div class="card-title">
+                                <div>
+                                    <div class="eyebrow">AI CANDIDATE ASSESSMENT</div>
+                                    <h3>Exoplanet candidate validation</h3>
+                                </div>
+
+                                <span class="sparkle">✦</span>
+                            </div>
+
+                            <div class="candidate-classification">
+
+                                <span class="candidate-label">
+                                    PRELIMINARY CLASSIFICATION
+                                </span>
+
+                                <strong id="candidateClassification">
+                                    Awaiting validation
+                                </strong>
+
+                                <p id="candidateExplanation">
+                                    Candidate assessment will appear after BLS analysis.
+                                </p>
+
+                            </div>
+
+                            <div class="detail-row">
+                                <span>Validation checks passed</span>
+                                <strong id="validationChecks">—</strong>
+                            </div>
+
+                            <div class="detail-row">
+                                <span>Validation method</span>
+                                <strong id="validationMethod">
+                                    Rule-based screening
+                                </strong>
+                            </div>
+
+                            <div class="detail-row">
+                                <span>Assessment status</span>
+                                <strong id="validationStatus">Pending</strong>
+                            </div>
+
+                            <p class="disclaimer">
+                                This is a preliminary automated screening result.
+                                It does not confirm the presence of an exoplanet.
+                            </p>
+
+                        </article>
+
+                        <!-- PHASE-FOLDED LIGHT CURVE -->
+                        <article class="chart-card glass bls-chart-card">
+
+                            <div class="card-title">
+                                <div>
+                                    <div class="eyebrow">PERIODIC SIGNAL VISUALIZATION</div>
+                                    <h3>Phase-folded light curve</h3>
+                                </div>
+
+                                <span class="chart-legend">
+                                    <i></i> Normalized flux
+                                </span>
+                            </div>
+
+                            <div class="chart-wrap bls-chart-wrap">
+                                <canvas id="phaseCurveChart"></canvas>
+                            </div>
+
+                            <div class="chart-axis">
+                                <span>PHASE</span>
+                                <span>NORMALIZED FLUX</span>
+                            </div>
+
+                        </article>
+
+                        <p class="disclaimer">
+                            BLS identifies the highest-power periodic transit-like signal
+                            in the configured search range. This is an exploratory
+                            candidate, not confirmation of an exoplanet.
+                        </p>
+
+                    </section>
+
+                    <p class="disclaimer">
+                        Preprocessing and visualization only.
+                        A light-curve pattern is not, by itself,
+                        confirmation of an exoplanet.
+                    </p>
+
+                </section>
+
+                <!-- ANALYSIS FOOTER -->
+                <footer>
+                    ASTRODETECT AI
+                    <span>·</span>
+                    EXPLORING THE SIGNALS OF DISTANT WORLDS
+                </footer>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

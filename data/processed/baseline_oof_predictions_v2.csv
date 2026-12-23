@@ -1,0 +1,61 @@
+model,fold,kepid,actual_label,predicted_label,correct
+Logistic Regression,1,3542928,0,1,0
+Logistic Regression,1,4739565,0,1,0
+Logistic Regression,1,5213404,1,1,1
+Logistic Regression,1,10252275,1,1,1
+Logistic Regression,2,6774880,1,0,0
+Logistic Regression,2,9003126,0,1,0
+Logistic Regression,2,9328864,0,1,0
+Logistic Regression,2,11962284,1,1,1
+Logistic Regression,3,4815520,1,0,0
+Logistic Regression,3,5872139,0,0,1
+Logistic Regression,3,6462874,0,0,1
+Logistic Regression,3,12406749,1,0,0
+Logistic Regression,4,5026023,0,1,0
+Logistic Regression,4,5706966,1,1,1
+Logistic Regression,4,10281311,0,1,0
+Logistic Regression,4,12058204,1,1,1
+Logistic Regression,5,4243911,1,0,0
+Logistic Regression,5,6891543,0,0,1
+Logistic Regression,5,9396760,0,0,1
+Logistic Regression,5,11192998,1,1,1
+Random Forest,1,3542928,0,1,0
+Random Forest,1,4739565,0,1,0
+Random Forest,1,5213404,1,1,1
+Random Forest,1,10252275,1,0,0
+Random Forest,2,6774880,1,0,0
+Random Forest,2,9003126,0,1,0
+Random Forest,2,9328864,0,1,0
+Random Forest,2,11962284,1,1,1
+Random Forest,3,4815520,1,0,0
+Random Forest,3,5872139,0,0,1
+Random Forest,3,6462874,0,1,0
+Random Forest,3,12406749,1,0,0
+Random Forest,4,5026023,0,0,1
+Random Forest,4,5706966,1,0,0
+Random Forest,4,10281311,0,1,0
+Random Forest,4,12058204,1,1,1
+Random Forest,5,4243911,1,0,0
+Random Forest,5,6891543,0,0,1
+Random Forest,5,9396760,0,0,1
+Random Forest,5,11192998,1,1,1
+SVM,1,3542928,0,1,0
+SVM,1,4739565,0,1,0
+SVM,1,5213404,1,1,1
+SVM,1,10252275,1,1,1
+SVM,2,6774880,1,0,0
+SVM,2,9003126,0,1,0
+SVM,2,9328864,0,1,0
+SVM,2,11962284,1,1,1
+SVM,3,4815520,1,0,0
+SVM,3,5872139,0,0,1
+SVM,3,6462874,0,0,1
+SVM,3,12406749,1,0,0
+SVM,4,5026023,0,1,0
+SVM,4,5706966,1,0,0
+SVM,4,10281311,0,1,0
+SVM,4,12058204,1,1,1
+SVM,5,4243911,1,0,0
+SVM,5,6891543,0,0,1
+SVM,5,9396760,0,0,1
+SVM,5,11192998,1,1,1
