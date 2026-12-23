@@ -5,3 +5,4 @@ pandas
 numpy
 python-multipart
 pydantic
+astropy==8.0.3
