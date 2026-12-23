@@ -1916,7 +1916,7 @@ put("validationStatus", "Pending");
 
             const preprocessingResponse = await fetch(
 
-                "http://127.0.0.1:8000/upload-lightcurve",
+                "/upload-lightcurve",
 
                 {
 
@@ -1968,7 +1968,7 @@ put("validationStatus", "Pending");
 
             const blsResponse = await fetch(
 
-            "http://127.0.0.1:8000/detect-transit",
+            "/detect-transit",
 
                 {
 
