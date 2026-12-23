@@ -1,130 +1,131 @@
 # 🌌 AstroDetect AI
 
-### AI-Powered Astronomical Signal Analysis & Exoplanet Transit Exploration
+### Astronomical Signal Analysis & Exoplanet Transit Exploration
 
 <p align="center">
-  <strong>Explore the unknown. Analyse stellar light curves. Investigate potential exoplanet signals.</strong>
+
+**Explore the unknown. Analyse stellar light curves. Investigate potential exoplanet signals.**
+
 </p>
 
 <p align="center">
-  <a href="https://astrodetect-ai.onrender.com/app/">🚀 Live Application</a> •
-  <a href="https://astrodetect-ai.onrender.com/docs">📚 API Documentation</a> •
-  <a href="https://github.com/antarahpardessi24-stack/AstroDetect-AI">💻 GitHub Repository</a>
+  <a href="https://astrodetect-ai.onrender.com/app/"><strong>🚀 LAUNCH LIVE APPLICATION</strong></a>
 </p>
 
 ---
 
 ## 🌠 Overview
 
-**AstroDetect AI** is a Python-based astronomical signal analysis platform designed to process and investigate stellar light-curve data from NASA's Kepler and TESS missions.
+**AstroDetect AI** is an interactive astronomical data analysis platform developed using Python and modern web technologies.
 
-The application enables users to upload astronomical CSV datasets, perform data-quality assessment and preprocessing, visualise stellar brightness variations, and search for periodic transit-like signals using the Box Least Squares (BLS) algorithm.
+The platform analyses stellar light-curve observations from NASA's **Kepler and TESS missions** to investigate periodic brightness variations and identify potential exoplanet transit-like signals.
 
-The goal is to make exploratory astronomical data analysis more accessible through an interactive web application.
+Users can upload astronomical CSV datasets, perform data-quality assessment, preprocess observations, visualise stellar brightness variations and run periodic signal searches using the **Box Least Squares (BLS)** algorithm.
+
+The project aims to make exploratory astronomical signal analysis accessible through an interactive web application.
 
 ## 🎯 Project Objectives
 
 - Analyse stellar brightness variations over time.
 - Process and clean astronomical light-curve datasets.
 - Identify potential periodic transit-like signals.
-- Visualise stellar light curves and phase-folded signals.
-- Present preliminary candidate assessments and analysis metrics.
-- Provide an accessible interface for exploring astronomical datasets.
+- Visualise stellar light curves and phase-folded observations.
+- Calculate important transit-related parameters.
+- Perform preliminary candidate screening.
+- Present analytical results through an interactive dashboard.
 
 ## ✨ Key Features
 
 ### 1. Astronomical Data Upload
 - Upload Kepler and TESS light-curve CSV files.
 - Validate uploaded datasets.
-- Handle missing and invalid observations.
+- Support datasets containing missing or invalid observations.
 
 ### 2. Data Preprocessing
-- Assess data quality.
-- Identify invalid observations.
-- Filter unusable measurements.
+- Assess astronomical data quality.
+- Identify missing and invalid measurements.
+- Filter unusable observations.
 - Calculate statistical summaries.
+- Generate data-quality metrics.
 
-### 3. Light-Curve Visualisation
-- Plot stellar brightness variations over time.
+### 3. Stellar Light-Curve Visualisation
+- Visualise stellar brightness variations over time.
 - Explore normalised flux measurements.
-- Visualise potential transit-like dips.
+- Inspect potential transit-like dips.
 
-### 4. BLS Transit Detection
-- Apply the Box Least Squares algorithm.
+### 4. Box Least Squares (BLS) Analysis
 - Search for periodic transit-like signals.
-- Estimate orbital period, transit duration and depth.
-- Calculate BLS power and signal-to-noise metrics.
+- Estimate the strongest candidate orbital period.
+- Calculate transit duration and depth.
+- Evaluate BLS power and signal-to-noise metrics.
 
-### 5. Candidate Assessment
-- Perform preliminary rule-based validation checks.
-- Display screening results and confidence-related metrics.
-- Distinguish weak signals from more promising candidates.
+### 5. Preliminary Candidate Assessment
+- Perform rule-based validation checks.
+- Display preliminary signal assessments.
+- Identify weak or potentially interesting signals.
+- Present analysis metrics and screening results.
 
-### 6. Phase-Folded Visualisation
+### 6. Phase-Folded Light-Curve Visualisation
 - Fold observations using the detected period.
-- Visualise periodic signal patterns.
+- Visualise periodic brightness patterns.
 - Inspect potential transit behaviour.
 
-## 🖥️ Live Application
+## 🖥️ Application Preview
 
-Try AstroDetect AI:
+The application provides an interactive dashboard for uploading, processing and analysing astronomical observations.
 
-**[Launch AstroDetect AI →](https://astrodetect-ai.onrender.com/app/)**
+**Live application:**
 
-API documentation:
+[🚀 Explore AstroDetect AI](https://astrodetect-ai.onrender.com/app/)
 
-**[Explore FastAPI Docs →](https://astrodetect-ai.onrender.com/docs)**
-
-The application is deployed using Render and supports access through desktop and mobile browsers.
-
-> Note: The free hosting instance may take additional time to respond after periods of inactivity.
+*Application screenshots will be added here.*
 
 ## 🛠️ Technology Stack
 
 | Category | Technologies |
 |---|---|
 | Programming Language | Python |
-| Backend | FastAPI, Uvicorn |
+| Backend Framework | FastAPI |
+| Server | Uvicorn |
 | Data Processing | Pandas, NumPy |
 | Astronomy | Astropy |
 | Signal Detection | Box Least Squares (BLS) |
 | Frontend | HTML, CSS, JavaScript |
-| Visualisation | JavaScript-based charts |
-| API | REST API |
+| API Architecture | REST |
 | Deployment | Render |
 | Version Control | Git, GitHub |
 
 ## ⚙️ System Architecture
 
 ```text
-             USER
-               |
-               v
-       AstroDetect Web UI
-               |
-               v
-          FastAPI Backend
-               |
-               v
-        CSV Data Upload
-               |
-               v
-       Data Preprocessing
-               |
-               v
-       Quality Assessment
-               |
-               v
-       Light-Curve Analysis
-               |
-               v
-        BLS Signal Search
-               |
-               v
-      Candidate Assessment
-               |
-               v
-     Results & Visualisations
+              USER
+                |
+                v
+       ASTRODETECT WEB UI
+                |
+                v
+         FASTAPI BACKEND
+                |
+                v
+        CSV DATA UPLOAD
+                |
+                v
+       DATA PREPROCESSING
+                |
+                v
+       QUALITY ASSESSMENT
+                |
+                v
+      LIGHT-CURVE ANALYSIS
+                |
+                v
+       BLS SIGNAL DETECTION
+                |
+                v
+      CANDIDATE ASSESSMENT
+                |
+                v
+      RESULTS & VISUALISATIONS
 ```
 
 ## 📂 Project Structure
@@ -141,8 +142,8 @@ AstroDetect-AI/
 │
 ├── frontend/
 │   ├── index.html
-│   ├── style.css
-│   └── app.js
+│   ├── app.js
+│   └── ...
 │
 ├── data/
 │   ├── raw/
@@ -157,13 +158,15 @@ AstroDetect-AI/
 └── README.md
 ```
 
-## 🚀 Installation & Setup
+## 🚀 Getting Started
+
+Follow these steps to run AstroDetect AI locally.
 
 ### Prerequisites
 
-- Python 3.10 or later
+- Python 3.11 or later
 - Git
-- A modern web browser
+- Modern web browser
 
 ### 1. Clone the repository
 
@@ -171,7 +174,7 @@ AstroDetect-AI/
 git clone https://github.com/antarahpardessi24-stack/AstroDetect-AI.git
 ```
 
-### 2. Navigate into the project
+### 2. Navigate to the project
 
 ```bash
 cd AstroDetect-AI
@@ -183,80 +186,85 @@ cd AstroDetect-AI
 python -m venv .venv
 ```
 
-Activate it on Windows:
+### 4. Activate the environment
+
+Windows PowerShell:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-### 4. Install dependencies
+### 5. Install dependencies
 
-```bash
+```powershell
 cd backend
 pip install -r requirements.txt
 ```
 
-### 5. Start the application
+### 6. Start the backend server
 
-```bash
+```powershell
 uvicorn main:app --reload --host 127.0.0.1 --port 8000
 ```
 
-### 6. Open the application
+### 7. Open the application
 
-- Dashboard: http://127.0.0.1:8000/app/
-- API documentation: http://127.0.0.1:8000/docs
-- Health check: http://127.0.0.1:8000/health
+Open the following address in your browser:
+
+```text
+http://127.0.0.1:8000/app/
+```
 
 ## 🔬 Scientific Methodology
 
-AstroDetect AI uses the Box Least Squares (BLS) method to search for periodic transit-like signals in stellar brightness measurements.
+AstroDetect AI uses the **Box Least Squares (BLS)** algorithm to search for periodic transit-like patterns in stellar brightness measurements.
 
 The analysis workflow includes:
 
-1. Light-curve data ingestion.
+1. Astronomical light-curve ingestion.
 2. Data validation and quality filtering.
 3. Flux preprocessing and normalisation.
 4. Periodic signal search using BLS.
 5. Estimation of transit-related parameters.
-6. Preliminary candidate screening.
+6. Preliminary rule-based candidate assessment.
 7. Phase-folded light-curve visualisation.
 
 ## ⚠️ Scientific Limitations
 
-AstroDetect AI is an exploratory analysis platform, not an automated scientific confirmation system.
+AstroDetect AI is an exploratory astronomical analysis platform. Its results should not be interpreted as scientific confirmation of an exoplanet.
 
-- A periodic dip in stellar brightness does not necessarily indicate an exoplanet.
-- Eclipsing binary stars and instrumental effects can mimic transit signals.
-- BLS identifies promising periodic transit-like patterns within its configured search range.
-- Rule-based validation checks do not establish astrophysical confirmation.
+- A periodic brightness dip does not necessarily indicate an exoplanet.
+- Eclipsing binary stars can produce transit-like signals.
+- Instrumental effects and observational noise may affect results.
+- BLS identifies the strongest periodic signal within the configured search range.
+- Preliminary rule-based checks do not establish astrophysical confirmation.
 - Independent validation and additional observations are necessary before confirming an exoplanet.
 
-## 🔭 Future Improvements
+## 🔭 Future Development
 
 - Machine-learning-based astronomical signal classification.
-- Expanded support for additional astronomical datasets.
-- Improved candidate ranking and validation.
-- More advanced noise and anomaly detection.
-- Model evaluation using labelled astronomical datasets.
-- Enhanced interactive scientific visualisations.
-- Cloud-based scalable data processing.
+- Improved transit candidate ranking.
+- Expanded support for astronomical datasets.
+- Advanced noise and anomaly detection.
+- Evaluation using labelled astronomical datasets.
+- Enhanced interactive visualisations.
+- Scalable cloud-based astronomical data processing.
 
 ## 👩‍💻 Author
 
 **Antarah Pardessi**
 
-Data Science Student | Machine Learning & AI Enthusiast
+Data Science Student | AI & Machine Learning Enthusiast
 
-- GitHub: [@antarahpardessi24-stack](https://github.com/antarahpardessi24-stack)
+- GitHub: [antarahpardessi24-stack](https://github.com/antarahpardessi24-stack)
 - LinkedIn: [Antarah Pardessi](https://www.linkedin.com/in/antarah-pardessi-b0bb773a6/)
 
 ---
 
 <p align="center">
-  <strong>🌌 AstroDetect AI — Exploring the Signals of Distant Worlds</strong>
-</p>
 
-<p align="center">
-  Built with Python, Data Science and a curiosity for the universe.
+**🌌 AstroDetect AI — Exploring the Signals of Distant Worlds**
+
+*Built with Python, Data Science and curiosity about the universe.*
+
 </p>
