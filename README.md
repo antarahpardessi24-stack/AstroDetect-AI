@@ -257,7 +257,7 @@ AstroDetect AI is an exploratory astronomical analysis platform. Its results sho
 Data Science Student | AI & Machine Learning Enthusiast
 
 - GitHub: [antarahpardessi24-stack](https://github.com/antarahpardessi24-stack)
-- LinkedIn: [Antarah Pardessi](https://www.linkedin.com/in/antarah-pardessi-b0bb773a6/)
+- LinkedIn: [Antarah Pardessi](https://www.linkedin.com/in/antarah-pardessi-652a24456/)
 
 ---
 
